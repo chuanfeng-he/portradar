@@ -1,0 +1,97 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "portradar"
+version = "0.1.0"
+description = "Local Port, Listening Socket, Process-Ancestry & Exposure Radar — CLI, Live Dark-Glass Web Studio & Read-Safe MCP Server."
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.10"
+authors = [
+    { name = "chuanfeng-he" },
+]
+keywords = [
+    "ports",
+    "sockets",
+    "network-security",
+    "process-tree",
+    "localhost",
+    "lsof",
+    "netstat",
+    "ss",
+    "mcp",
+    "model-context-protocol",
+    "developer-tools",
+    "sarif",
+    "cli",
+]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Environment :: Console",
+    "Environment :: Web Environment",
+    "Intended Audience :: Developers",
+    "Intended Audience :: System Administrators",
+    "License :: OSI Approved :: MIT License",
+    "Operating System :: OS Independent",
+    "Operating System :: POSIX :: Linux",
+    "Operating System :: MacOS",
+    "Operating System :: Microsoft :: Windows",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3 :: Only",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Topic :: Security",
+    "Topic :: System :: Networking :: Monitoring",
+    "Topic :: Software Development :: Quality Assurance",
+    "Typing :: Typed",
+]
+dependencies = []
+
+[project.optional-dependencies]
+toml = [
+    'tomli>=2.0; python_version < "3.11"',
+]
+dev = [
+    'tomli>=2.0; python_version < "3.11"',
+    "pytest>=7.4.0",
+    "ruff>=0.6.0",
+    "mypy>=1.10.0",
+]
+
+[project.urls]
+Homepage = "https://github.com/chuanfeng-he/portradar"
+Repository = "https://github.com/chuanfeng-he/portradar"
+Issues = "https://github.com/chuanfeng-he/portradar/issues"
+Changelog = "https://github.com/chuanfeng-he/portradar/releases"
+
+[project.scripts]
+portradar = "portradar.cli:main"
+prad = "portradar.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+portradar = ["py.typed"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q --strict-markers"
+
+[tool.ruff]
+line-length = 100
+target-version = "py310"
+src = ["src", "tests"]
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP", "SIM"]
+ignore = ["E501"]
+
+[tool.mypy]
+python_version = "3.10"
+strict = true
+packages = ["portradar"]
