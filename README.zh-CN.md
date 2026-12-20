@@ -9,6 +9,8 @@
 [![Python 3.10+](https://img.shields.io/badge/python-3.10%20%7C%203.11%20%7C%203.12%20%7C%203.13-3776AB?logo=python&logoColor=white)](pyproject.toml)
 [![运行时依赖: 0](https://img.shields.io/badge/dependencies-zero-10b981)](pyproject.toml)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-chuanfeng-he-portradar-45fcfe07/badge.svg)](https://www.tensorblock.co/mcp/servers/github-chuanfeng-he-portradar-45fcfe07)
+
 
 [English](README.md) | **简体中文**
 
