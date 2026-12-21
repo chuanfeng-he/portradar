@@ -818,7 +818,7 @@ def format_markdown(snapshot: RadarSnapshot) -> str:
     return "\n".join(lines).rstrip() + "\n"
 
 
-def format_sarif(snapshot: RadarSnapshot, tool_version: str = "0.1.0") -> str:
+def format_sarif(snapshot: RadarSnapshot, tool_version: str = "0.1.1") -> str:
     """Serialize findings into OASIS SARIF 2.1.0 JSON format for GitHub Code Scanning."""
     level_map: dict[Severity, str] = {
         Severity.CRITICAL: "error",

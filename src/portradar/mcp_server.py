@@ -359,7 +359,7 @@ def dispatch_mcp_tool(
 
 def handle_jsonrpc_request(
     request: dict[str, object],
-    server_version: str = "0.1.0",
+    server_version: str = "0.1.1",
     default_demo: bool = False,
     config: RadarConfig | None = None,
 ) -> dict[str, object] | None:
@@ -531,7 +531,7 @@ def write_framed_message(
 def serve_mcp_stdio(
     stdin: BinaryIO | None = None,
     stdout: BinaryIO | None = None,
-    server_version: str = "0.1.0",
+    server_version: str = "0.1.1",
     default_demo: bool = False,
     config: RadarConfig | None = None,
 ) -> None:

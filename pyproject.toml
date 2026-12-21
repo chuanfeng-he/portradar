@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "portradar"
-version = "0.1.0"
+version = "0.1.1"
 description = "Local Port, Listening Socket, Process-Ancestry & Exposure Radar — CLI, Live Dark-Glass Web Studio & Read-Safe MCP Server."
 readme = "README.md"
 license = { text = "MIT" }

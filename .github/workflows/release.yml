@@ -53,7 +53,7 @@ jobs:
   pypi-publish:
     name: Publish to PyPI (Trusted Publisher OIDC)
     needs: build-dist
-    if: startsWith(github.ref, 'refs/tags/v') || github.event_name == 'workflow_dispatch'
+    if: github.event_name == 'workflow_dispatch'
     runs-on: ubuntu-latest
     environment:
       name: pypi
